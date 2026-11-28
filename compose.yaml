@@ -18,6 +18,7 @@ services:
       GITHUB_TOKEN: ${GITHUB_TOKEN:-}
       GH_TOKEN: ${GITHUB_TOKEN:-}
       GITHUB_REPOSITORY: csagataj2/morphe-patches
+      MORPHE_SIGNING_KEY: ${MORPHE_SIGNING_KEY:-}
       ANDROID_HOME: /opt/android-sdk
       ANDROID_SDK_ROOT: /opt/android-sdk
       MORPHE_DATA_DIR: /home/dev/.local/share/morphe

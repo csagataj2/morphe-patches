@@ -14,6 +14,11 @@ fi
 # These directories are bind-mounted into the container.
 mkdir -p "$HOME/.gradle" "$HOME/.android" "$HOME/.local/share/morphe" "$HOME/.config/gh"
 
+# Sign local builds with the same key used by the release workflow, when available.
+if [[ -z "${MORPHE_SIGNING_KEY:-}" && -f "$HOME/.local/share/morphe/keys/morphe-signing.key" ]]; then
+    export MORPHE_SIGNING_KEY="$(cat "$HOME/.local/share/morphe/keys/morphe-signing.key")"
+fi
+
 if ! grep -qE '^GITHUB_TOKEN=.+' .env; then
     # Fall back to the token stored by `gh auth login` (mounted from ~/.config/gh).
     if token="$(docker compose run --rm -T dev -lc 'gh auth token' 2>/dev/null | tail -n 1)" && [[ -n "$token" ]]; then
