@@ -31,6 +31,17 @@ jobs:
           node-version: 'lts/*'
           cache: 'npm'
 
+      # The extensions module uses the Android Gradle plugin and requires SDK 36.
+      - name: Setup Android SDK
+        run: |
+          if command -v sdkmanager >/dev/null 2>&1; then
+            SDKMANAGER=sdkmanager
+          else
+            SDKMANAGER="${ANDROID_HOME:-$ANDROID_SDK_ROOT}/cmdline-tools/latest/bin/sdkmanager"
+          fi
+          yes | "$SDKMANAGER" --licenses >/dev/null
+          "$SDKMANAGER" "platforms;android-36" "build-tools;36.0.0" >/dev/null
+
       - name: Install dependencies
         run: npm install
 

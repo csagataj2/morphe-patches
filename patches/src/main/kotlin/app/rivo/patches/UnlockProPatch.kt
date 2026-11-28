@@ -12,6 +12,8 @@ val unlockProPatch = patch(
 ) {
     compatibleWith(COMPATIBILITY_RIVO)
 
+    dependsOn(bypassPairipPatch)
+
     execute {
         // The active Pro getter calls the lifetime getter, so patching both
         // also disables ads through the app's own ad gate.

@@ -14,6 +14,8 @@ val removeAnalyticsPatch = patch(
 ) {
     compatibleWith(COMPATIBILITY_RIVO)
 
+    dependsOn(bypassPairipPatch)
+
     execute {
         // Stop Aptabase initialization and the app_started event.
         RivoAptabaseInitFingerprint.method.addInstructions(0, "return-void")

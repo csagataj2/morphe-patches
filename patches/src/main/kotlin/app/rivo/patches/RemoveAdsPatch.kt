@@ -12,6 +12,8 @@ val removeAdsPatch = patch(
 ) {
     compatibleWith(COMPATIBILITY_RIVO)
 
+    dependsOn(bypassPairipPatch)
+
     execute {
         // The app keeps Pro customizations unlocked while ads are enabled,
         // so hiding ads alone does not downgrade the free tier.
