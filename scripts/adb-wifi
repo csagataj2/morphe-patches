@@ -7,4 +7,9 @@
 #   ./scripts/adb-wifi mdns
 set -euo pipefail
 root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+if command -v adb >/dev/null 2>&1; then
+    # A host adb server persists across calls and is shared with the container.
+    exec adb "$@"
+fi
+
 exec "$root/scripts/dev" -lc 'exec adb "$@"' -- "$@"
