@@ -1,3 +1,9 @@
+## [1.1.0-dev.2](https://github.com/csagataj2/morphe-patches/compare/v1.1.0-dev.1...v1.1.0-dev.2) (2026-11-28)
+
+### 🐛 Bug Fixes
+
+* publish valid release download URL and signing key ([909a665](https://github.com/csagataj2/morphe-patches/commit/909a6658e3ee3529cbf5c663c6cc17d68198cdb8))
+
 ## [1.1.0-dev.1](https://github.com/csagataj2/morphe-patches/compare/v1.0.0...v1.1.0-dev.1) (2026-11-28)
 
 ### ✨ New Features
