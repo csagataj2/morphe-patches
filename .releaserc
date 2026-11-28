@@ -38,7 +38,7 @@
         "releaseJson": {
           "path": "patches-bundle.json",
           "downloadUrlTemplate": "https://${host}/${owner}/${repo}/releases/download/v${version}/patches-${version}.mpp",
-          "signatureUrlTemplate": "https://${host}/${owner}/${repo}/releases/download/v${version}/patches-${version}.mpp.asc",
+          "signatureUrlTemplate": "",
           "publicKeyPath": "morphe-signing.pub"
         }
       }
