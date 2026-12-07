@@ -21,4 +21,21 @@ object Constants {
             )
         )
     )
+
+    val COMPATIBILITY_RIVO_RECORDER = Compatibility(
+        name = "Rivo Recorder",
+        packageName = "com.grinch.rivorecorder",
+        description = "Rivo's companion call recorder.",
+        apkFileType = ApkFileType.APK,
+        appIconColor = 0x10B981,
+        signatures = setOf(
+            "a8feb90f2a3341c04315bfe2e0bcb639b422006185ca41cc68dfcd21f20fba18"
+        ),
+        targets = listOf(
+            AppTarget(
+                version = "1.1.0",
+                versionCode = 5
+            )
+        )
+    )
 }

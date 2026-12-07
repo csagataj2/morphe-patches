@@ -56,3 +56,70 @@ object RivoAptabaseInitFingerprint : Fingerprint(
     parameters = listOf("Lcom/grinch/rivo4/RivoApp;"),
     strings = listOf("A-US-4143667840", "app_started")
 )
+
+/**
+ * The screen-lock check used by the in-call UI. On a closed Samsung Clear Side
+ * View cover, the full-screen Rivo activity is behind SystemUI's COVER window.
+ */
+object RivoCallScreenLockFingerprint : Fingerprint(
+    definingClass = "Lo/em;",
+    name = "Oo",
+    isStatic = true,
+    returnType = "Z",
+    parameters = listOf("Landroid/content/Context;")
+)
+
+/**
+ * Decides whether the incoming-call activity should be launched full screen.
+ */
+object RivoFullscreenCallPolicyFingerprint : Fingerprint(
+    definingClass = "Lo/em;",
+    name = "IIO",
+    isStatic = true,
+    returnType = "Z",
+    parameters = listOf("Landroid/content/Context;", "Lo/ia3;")
+)
+
+/**
+ * Rivo's foreground activity is a safe place to request optional Shizuku access.
+ */
+object RivoMainActivityOnCreateFingerprint : Fingerprint(
+    definingClass = "Lcom/grinch/rivo4/MainActivity;",
+    name = "onCreate",
+    isStatic = false,
+    returnType = "V",
+    parameters = listOf("Landroid/os/Bundle;")
+)
+
+/**
+ * Rivo's call activity is started by CallService for incoming and ongoing calls.
+ */
+object RivoCallActivityOnCreateFingerprint : Fingerprint(
+    definingClass = "Lcom/grinch/rivo4/controller/CallActivity;",
+    name = "onCreate",
+    isStatic = false,
+    returnType = "V",
+    parameters = listOf("Landroid/os/Bundle;")
+)
+
+/**
+ * Some call-state changes reuse Rivo's existing call activity instance.
+ */
+object RivoCallActivityOnNewIntentFingerprint : Fingerprint(
+    definingClass = "Lcom/grinch/rivo4/controller/CallActivity;",
+    name = "onNewIntent",
+    isStatic = false,
+    returnType = "V",
+    parameters = listOf("Landroid/content/Intent;")
+)
+
+/**
+ * Builds a notification from Rivo's NotificationCompat-style builder.
+ */
+object RivoCallNotificationBuilderFingerprint : Fingerprint(
+    definingClass = "Lo/ww2;",
+    name = "I1",
+    isStatic = false,
+    returnType = "Landroid/app/Notification;",
+    parameters = emptyList()
+)
