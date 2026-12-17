@@ -1,10 +1,44 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.1.0",
+  "version": "1.2.0-dev.1",
   "patches": [
     {
       "name": "Bypass PairIP",
       "description": "Bypasses the Google Play PairIP license wrapper so re-signed builds can start.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.grinch.rivo4",
+          "name": "Rivo",
+          "description": "Modern Material 3 dialer and contacts app.",
+          "apkFileType": "APKS",
+          "appIconColor": "#10B981",
+          "signatures": [
+            "af7bc8101ac9d74b935b314b71c7ee1ded0f9d45ab074c727f821189f45650c5"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.4",
+              "versionCodes": {
+                "ARM64_V8A": 2026092100,
+                "ARMEABI_V7A": 2026092100,
+                "X86_64": 2026092100,
+                "X86": 2026092100
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Clear View call controls",
+      "description": "Adds a compact call screen for an attached, closed Samsung Clear View type-15 cover.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -182,6 +216,195 @@
       "options": []
     },
     {
+      "name": "Disable typing indicator",
+      "description": "Disables the indicator while typing a message.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.facebook.orca",
+          "name": "Messenger",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#0866FF",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "590.0.0.61.199",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 28,
+              "description": "Arm64 builds: 348023504, 348023523, 348023594, 348023597"
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide Facebook buttons",
+      "description": "Hides buttons and shortcuts that open Facebook.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.facebook.orca",
+          "name": "Messenger",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#0866FF",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "590.0.0.61.199",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 28,
+              "description": "Arm64 builds: 348023504, 348023523, 348023594, 348023597"
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide inbox ads",
+      "description": "Hides ads in inbox.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.facebook.orca",
+          "name": "Messenger",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#0866FF",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "590.0.0.61.199",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 28,
+              "description": "Arm64 builds: 348023504, 348023523, 348023594, 348023597"
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide inbox stories and notes tray",
+      "description": "Hides the stories and notes horizontal tray at the top of the inbox.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.facebook.orca",
+          "name": "Messenger",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#0866FF",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "590.0.0.61.199",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 28,
+              "description": "Arm64 builds: 348023504, 348023523, 348023594, 348023597"
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide inbox subtabs",
+      "description": "Hides Home and Channels tabs between active now tray and chats.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.facebook.orca",
+          "name": "Messenger",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#0866FF",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "590.0.0.61.199",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 28,
+              "description": "Arm64 builds: 348023504, 348023523, 348023594, 348023597"
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Open links externally",
+      "description": "Always opens links in your default browser instead of the in-app browser, regardless of the in-app setting.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.facebook.orca",
+          "name": "Messenger",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#0866FF",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "590.0.0.61.199",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 28,
+              "description": "Arm64 builds: 348023504, 348023523, 348023594, 348023597"
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove Meta AI",
+      "description": "Removes UI elements related to Meta AI.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.facebook.orca",
+          "name": "Messenger",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#0866FF",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "590.0.0.61.199",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 28,
+              "description": "Arm64 builds: 348023504, 348023523, 348023594, 348023597"
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Remove ads",
       "description": "Removes banner and post-call ads from Rivo.",
       "default": true,
@@ -248,6 +471,77 @@
         }
       ],
       "options": []
+    },
+    {
+      "name": "Rivo Recorder signer compatibility",
+      "description": "Re-signs Rivo Recorder with the same Morphe key as Rivo so its signature-protected service remains accessible.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.grinch.rivorecorder",
+          "name": "Rivo Recorder",
+          "description": "Rivo's companion call recorder.",
+          "apkFileType": "APK",
+          "appIconColor": "#10B981",
+          "signatures": [
+            "a8feb90f2a3341c04315bfe2e0bcb639b422006185ca41cc68dfcd21f20fba18"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.0",
+              "versionCodes": {
+                "ARM64_V8A": 5,
+                "ARMEABI_V7A": 5,
+                "X86_64": 5,
+                "X86": 5
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Spoof package version",
+      "description": "Sets a very high version code so the Play Store treats the app as already up to date and never offers an update.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.facebook.orca",
+          "name": "Messenger",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#0866FF",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "590.0.0.61.199",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 28,
+              "description": "Arm64 builds: 348023504, 348023523, 348023594, 348023597"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "versionCode",
+          "title": "Version code",
+          "description": "The version code to set. Must be higher than the Play Store version to suppress updates. Defaults to the maximum value.",
+          "required": true,
+          "type": "kotlin.String",
+          "default": "2147483647",
+          "values": null
+        }
+      ]
     },
     {
       "name": "Unlock Pro",

@@ -25,9 +25,9 @@ enable the pre-release channel in Morphe to receive them.
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.1.0](https://github.com/csagataj2/morphe-patches/releases/tag/v1.1.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;9 patches total
+> **[v1.2.0-dev.1](https://github.com/csagataj2/morphe-patches/releases/tag/v1.2.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;19 patches total
 <details open>
-<summary>📦 Rivo&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
+<summary>📦 Rivo&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
 <br>
 
 **🎯 Supported versions:**
@@ -38,6 +38,7 @@ enable the pre-release channel in Morphe to receive them.
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Bypass PairIP](#bypass-pairip) | Bypasses the Google Play PairIP license wrapper so re-signed builds can start. |  |
+| [Clear View call controls](#clear-view-call-controls) | Adds a compact call screen for an attached, closed Samsung Clear View type-15 cover. |  |
 | [Remove ads](#remove-ads) | Removes banner and post-call ads from Rivo. |  |
 | [Remove analytics](#remove-analytics) | Disables Aptabase and Firebase/AdMob analytics collection in Rivo. |  |
 | [Unlock Pro](#unlock-pro) | Unlocks all Rivo Pro features without a subscription. |  |
@@ -60,6 +61,44 @@ enable the pre-release channel in Morphe to receive them.
 | [Disable SSL Pinning](#disable-ssl-pinning) | Disables SSL certificate pinning in MobilKincstár, allowing traffic interception. |  |
 | [Disable Screenshot Protection](#disable-screenshot-protection) | Allows taking screenshots and screen recording in MobilKincstár. |  |
 | [Disable Tamper Protection](#disable-tamper-protection) | Aggressively bypasses the protector's monitoring services and initialization. |  |
+
+</details>
+
+<details open>
+<summary>📦 Messenger&nbsp;&nbsp;•&nbsp;&nbsp;8 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 590.0.0.61.199 |
+| :---: |
+| Arm64 builds: 348023504, 348023523, 348023594, 348023597 |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable typing indicator](#disable-typing-indicator) | Disables the indicator while typing a message. |  |
+| [Hide Facebook buttons](#hide-facebook-buttons) | Hides buttons and shortcuts that open Facebook. |  |
+| [Hide inbox ads](#hide-inbox-ads) | Hides ads in inbox. |  |
+| [Hide inbox stories and notes tray](#hide-inbox-stories-and-notes-tray) | Hides the stories and notes horizontal tray at the top of the inbox. |  |
+| [Hide inbox subtabs](#hide-inbox-subtabs) | Hides Home and Channels tabs between active now tray and chats. |  |
+| [Open links externally](#open-links-externally) | Always opens links in your default browser instead of the in-app browser, regardless of the in-app setting. |  |
+| [Remove Meta AI](#remove-meta-ai) | Removes UI elements related to Meta AI. |  |
+| [Spoof package version](#spoof-package-version) | Sets a very high version code so the Play Store treats the app as already up to date and never offers an update. | • Version code |
+
+</details>
+
+<details open>
+<summary>📦 Rivo Recorder&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 1.1.0 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Rivo Recorder signer compatibility](#rivo-recorder-signer-compatibility) | Re-signs Rivo Recorder with the same Morphe key as Rivo so its signature-protected service remains accessible. |  |
 
 </details>
 

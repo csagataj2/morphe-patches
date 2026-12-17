@@ -1,3 +1,10 @@
+## [1.2.0-dev.1](https://github.com/csagataj2/morphe-patches/compare/v1.1.0...v1.2.0-dev.1) (2026-12-17)
+
+### ✨ New Features
+
+* add Clear View cover call controls for Rivo ([853eee9](https://github.com/csagataj2/morphe-patches/commit/853eee9309956e8a3a4def074339acbc4d360dd0))
+* add Messenger patches for 590.0.0.61.199 ([154199f](https://github.com/csagataj2/morphe-patches/commit/154199f514a67a66e859db84bf0d7a9ce4c9ace0))
+
 ## [1.1.0](https://github.com/csagataj2/morphe-patches/compare/v1.0.0...v1.1.0) (2026-11-28)
 
 ### ✨ New Features
