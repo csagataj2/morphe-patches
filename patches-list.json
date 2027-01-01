@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.2.0-dev.1",
+  "version": "1.2.0-dev.2",
   "patches": [
     {
       "name": "Bypass PairIP",
@@ -542,6 +542,40 @@
           "values": null
         }
       ]
+    },
+    {
+      "name": "T9 accent-insensitive contact search",
+      "description": "Normalizes accents and non-decomposing letters in contact names so T9 dialpad search matches them (e.g. 473 matches gré).",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.grinch.rivo4",
+          "name": "Rivo",
+          "description": "Modern Material 3 dialer and contacts app.",
+          "apkFileType": "APKS",
+          "appIconColor": "#10B981",
+          "signatures": [
+            "af7bc8101ac9d74b935b314b71c7ee1ded0f9d45ab074c727f821189f45650c5"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.4",
+              "versionCodes": {
+                "ARM64_V8A": 2026092100,
+                "ARMEABI_V7A": 2026092100,
+                "X86_64": 2026092100,
+                "X86": 2026092100
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
     },
     {
       "name": "Unlock Pro",

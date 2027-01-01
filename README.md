@@ -25,9 +25,9 @@ enable the pre-release channel in Morphe to receive them.
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.2.0-dev.1](https://github.com/csagataj2/morphe-patches/releases/tag/v1.2.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;19 patches total
+> **[v1.2.0-dev.2](https://github.com/csagataj2/morphe-patches/releases/tag/v1.2.0-dev.2)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;20 patches total
 <details open>
-<summary>📦 Rivo&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
+<summary>📦 Rivo&nbsp;&nbsp;•&nbsp;&nbsp;6 patches</summary>
 <br>
 
 **🎯 Supported versions:**
@@ -41,6 +41,7 @@ enable the pre-release channel in Morphe to receive them.
 | [Clear View call controls](#clear-view-call-controls) | Adds a compact call screen for an attached, closed Samsung Clear View type-15 cover. |  |
 | [Remove ads](#remove-ads) | Removes banner and post-call ads from Rivo. |  |
 | [Remove analytics](#remove-analytics) | Disables Aptabase and Firebase/AdMob analytics collection in Rivo. |  |
+| [T9 accent-insensitive contact search](#t9-accent-insensitive-contact-search) | Normalizes accents and non-decomposing letters in contact names so T9 dialpad search matches them (e.g. 473 matches gré). |  |
 | [Unlock Pro](#unlock-pro) | Unlocks all Rivo Pro features without a subscription. |  |
 
 </details>

@@ -1,3 +1,9 @@
+## [1.2.0-dev.2](https://github.com/csagataj2/morphe-patches/compare/v1.2.0-dev.1...v1.2.0-dev.2) (2027-01-01)
+
+### ✨ New Features
+
+* add T9 accent-insensitive contact search for Rivo ([f63775b](https://github.com/csagataj2/morphe-patches/commit/f63775bfebd142385cf60dca59ff194f428e569d))
+
 ## [1.2.0-dev.1](https://github.com/csagataj2/morphe-patches/compare/v1.1.0...v1.2.0-dev.1) (2026-12-17)
 
 ### ✨ New Features
