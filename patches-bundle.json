@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-17T13:32:04",
-  "description": "## [1.2.0-dev.1](https://github.com/csagataj2/morphe-patches/compare/v1.1.0...v1.2.0-dev.1) (2026-12-17)\n\n### ✨ New Features\n\n* add Clear View cover call controls for Rivo ([853eee9](https://github.com/csagataj2/morphe-patches/commit/853eee9309956e8a3a4def074339acbc4d360dd0))\n* add Messenger patches for 590.0.0.61.199 ([154199f](https://github.com/csagataj2/morphe-patches/commit/154199f514a67a66e859db84bf0d7a9ce4c9ace0))",
-  "download_url": "https://github.com/csagataj2/morphe-patches/releases/download/v1.2.0-dev.1/patches-1.2.0-dev.1.mpp",
+  "created_at": "2027-01-01T15:03:48",
+  "description": "## [1.2.0-dev.2](https://github.com/csagataj2/morphe-patches/compare/v1.2.0-dev.1...v1.2.0-dev.2) (2027-01-01)\n\n### ✨ New Features\n\n* add T9 accent-insensitive contact search for Rivo ([f63775b](https://github.com/csagataj2/morphe-patches/commit/f63775bfebd142385cf60dca59ff194f428e569d))",
+  "download_url": "https://github.com/csagataj2/morphe-patches/releases/download/v1.2.0-dev.2/patches-1.2.0-dev.2.mpp",
   "signature_download_url": "",
-  "version": "1.2.0-dev.1",
+  "version": "1.2.0-dev.2",
   "public_key": "mL+abwmUykZwVccJ+uHUu3VIriM9wwMDganFmSXuPwo="
 }
