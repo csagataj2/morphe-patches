@@ -123,3 +123,14 @@ object RivoCallNotificationBuilderFingerprint : Fingerprint(
     returnType = "Landroid/app/Notification;",
     parameters = emptyList()
 )
+
+/**
+ * Maps a contact-name field and dialpad query to a T9 match.
+ */
+object RivoT9MatcherFingerprint : Fingerprint(
+    definingClass = "Lo/x51;",
+    name = "IIO",
+    isStatic = true,
+    returnType = "Z",
+    parameters = listOf("Ljava/lang/String;", "Ljava/lang/String;")
+)
